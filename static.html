@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Simple Site</title>
+    <style>
+        /* CSS: Making it look pretty */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            background-color: #f4f4f9;
+            color: #333;
+        }
+        header {
+            background: #2c3e50;
+            color: white;
+            width: 100%;
+            padding: 2rem 0;
+            text-align: center;
+        }
+        main {
+            max-width: 800px;
+            padding: 2rem;
+            text-align: center;
+        }
+        .btn {
+            background: #3498db;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+        .btn:hover {
+            background: #2980b9;
+        }
+        footer {
+            margin-top: auto;
+            padding: 1rem;
+            font-size: 0.8rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Welcome to My Page</h1>
+        <p>Built from scratch in seconds.</p>
+    </header>
+
+    <main>
+        <h2>About This Site</h2>
+        <p>This is a single-page static website. It doesn't need a database or a complex server—it just works right out of the box.</p>
+        
+        <button class="btn" onclick="greet()">Click Me!</button>
+        <p id="message"></p>
+    </main>
+
+    <footer>
+        &copy; 2026 My Awesome Project
+    </footer>
+
+    <script>
+        // JS: Adding a little interaction
+        function greet() {
+            const msg = document.getElementById('message');
+            msg.innerText = "Thanks for stopping by! Hope you're having a great day.";
+            msg.style.color = "#27ae60";
+        }
+    </script>
+</body>
+</html>
